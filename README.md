@@ -1,9 +1,13 @@
-# Hospital Management System — Java Console Project
+# 🏥 Hospital Management System — Java Console Project
 ### College Mini Project | OOP Concepts Demonstrated
+
+A menu-driven Java console application for a hospital front desk: register patients, manage doctors, and book or cancel appointments. Built to demonstrate core Object-Oriented Programming concepts.
+
+> 💻 This is a console (terminal) program, so it has no web preview. See **How to Run** below.
 
 ---
 
-## 📁 Project Structure (8 Files Total)
+## 📁 Project Structure (8 Java files + README)
 
 ```
 HospitalManagementSystem/
@@ -105,3 +109,11 @@ Enter Date & Time: 2025-07-10 11:00
 | D001 | Dr. Arjun Rao     | Cardiology     | Yes       |
 | D002 | Dr. Meena Sharma  | Neurology      | Yes       |
 | D003 | Dr. Suresh Patil  | Orthopedics    | No        |
+
+---
+
+## 👤 Author
+
+**Govula Goutham Reddy** — B.Tech CSE, SR University
+
+[GitHub](https://github.com/govulagouthamreddy) · [LinkedIn](https://www.linkedin.com/in/govulagouthamreddy)
